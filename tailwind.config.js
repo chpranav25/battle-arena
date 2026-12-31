@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{fontFamily:{display:['Rajdhani','sans-serif'],body:['Inter','sans-serif']},boxShadow:{fire:'0 0 32px rgba(249,115,22,.18)'}}},plugins:[]};
